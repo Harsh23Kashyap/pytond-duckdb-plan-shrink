@@ -1,0 +1,1071 @@
+>>> Python -> AST | 22 functions [ q01, q02, q03, q04, q05, q06, q07, q08, q09, q10, q11, q12, q13, q14, q15, q16, q17, q18, q19, q20, q21, q22 ]
+>>> AST -> ANF	| q01
+>>> AST -> ANF	| q02
+>>> AST -> ANF	| q03
+>>> AST -> ANF	| q04
+>>> AST -> ANF	| q05
+>>> AST -> ANF	| q06
+>>> AST -> ANF	| q07
+>>> AST -> ANF	| q08
+>>> AST -> ANF	| q09
+>>> AST -> ANF	| q10
+>>> AST -> ANF	| q11
+>>> AST -> ANF	| q12
+>>> AST -> ANF	| q13
+>>> AST -> ANF	| q14
+>>> AST -> ANF	| q15
+>>> AST -> ANF	| q16
+>>> AST -> ANF	| q17
+>>> AST -> ANF	| q18
+>>> AST -> ANF	| q19
+>>> AST -> ANF	| q20
+>>> AST -> ANF	| q21
+>>> AST -> ANF	| q22
+>>> ANF -> TondIR | q01
+>>> TondIR -> SQL | q01
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q02
+>>> TondIR -> SQL | q02
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Optimization Iteration:  36 [0m
+[94m>>> Optimization Iteration:  37 [0m
+[94m>>> Optimization Iteration:  38 [0m
+[94m>>> Optimization Iteration:  39 [0m
+[94m>>> Optimization Iteration:  40 [0m
+[94m>>> Optimization Iteration:  41 [0m
+[94m>>> Optimization Iteration:  42 [0m
+[94m>>> Optimization Iteration:  43 [0m
+[94m>>> Optimization Iteration:  44 [0m
+[94m>>> Optimization Iteration:  45 [0m
+[94m>>> Optimization Iteration:  46 [0m
+[94m>>> Optimization Iteration:  47 [0m
+[94m>>> Optimization Iteration:  48 [0m
+[94m>>> Optimization Iteration:  49 [0m
+[94m>>> Optimization Iteration:  50 [0m
+[94m>>> Optimization Iteration:  51 [0m
+[94m>>> Optimization Iteration:  52 [0m
+[94m>>> Optimization Iteration:  53 [0m
+[94m>>> Optimization Iteration:  54 [0m
+[94m>>> Optimization Iteration:  55 [0m
+[94m>>> Optimization Iteration:  56 [0m
+[94m>>> Optimization Iteration:  57 [0m
+[94m>>> Optimization Iteration:  58 [0m
+[94m>>> Optimization Iteration:  59 [0m
+[94m>>> Optimization Iteration:  60 [0m
+[94m>>> Optimization Iteration:  61 [0m
+[94m>>> Optimization Iteration:  62 [0m
+[94m>>> Optimization Iteration:  63 [0m
+[94m>>> Optimization Iteration:  64 [0m
+[94m>>> Optimization Iteration:  65 [0m
+[94m>>> Optimization Iteration:  66 [0m
+[94m>>> Optimization Iteration:  67 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q03
+>>> TondIR -> SQL | q03
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Optimization Iteration:  36 [0m
+[94m>>> Optimization Iteration:  37 [0m
+[94m>>> Optimization Iteration:  38 [0m
+[94m>>> Optimization Iteration:  39 [0m
+[94m>>> Optimization Iteration:  40 [0m
+[94m>>> Optimization Iteration:  41 [0m
+[94m>>> Optimization Iteration:  42 [0m
+[94m>>> Optimization Iteration:  43 [0m
+[94m>>> Optimization Iteration:  44 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q04
+>>> TondIR -> SQL | q04
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q05
+>>> TondIR -> SQL | q05
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Optimization Iteration:  36 [0m
+[94m>>> Optimization Iteration:  37 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q06
+>>> TondIR -> SQL | q06
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Optimization Iteration:  36 [0m
+[94m>>> Optimization Iteration:  37 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q07
+>>> TondIR -> SQL | q07
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Optimization Iteration:  36 [0m
+[94m>>> Optimization Iteration:  37 [0m
+[94m>>> Optimization Iteration:  38 [0m
+[94m>>> Optimization Iteration:  39 [0m
+[94m>>> Optimization Iteration:  40 [0m
+[94m>>> Optimization Iteration:  41 [0m
+[94m>>> Optimization Iteration:  42 [0m
+[94m>>> Optimization Iteration:  43 [0m
+[94m>>> Optimization Iteration:  44 [0m
+[94m>>> Optimization Iteration:  45 [0m
+[94m>>> Optimization Iteration:  46 [0m
+[94m>>> Optimization Iteration:  47 [0m
+[94m>>> Optimization Iteration:  48 [0m
+[94m>>> Optimization Iteration:  49 [0m
+[94m>>> Optimization Iteration:  50 [0m
+[94m>>> Optimization Iteration:  51 [0m
+[94m>>> Optimization Iteration:  52 [0m
+[94m>>> Optimization Iteration:  53 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q08
+>>> TondIR -> SQL | q08
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Optimization Iteration:  36 [0m
+[94m>>> Optimization Iteration:  37 [0m
+[94m>>> Optimization Iteration:  38 [0m
+[94m>>> Optimization Iteration:  39 [0m
+[94m>>> Optimization Iteration:  40 [0m
+[94m>>> Optimization Iteration:  41 [0m
+[94m>>> Optimization Iteration:  42 [0m
+[94m>>> Optimization Iteration:  43 [0m
+[94m>>> Optimization Iteration:  44 [0m
+[94m>>> Optimization Iteration:  45 [0m
+[94m>>> Optimization Iteration:  46 [0m
+[94m>>> Optimization Iteration:  47 [0m
+[94m>>> Optimization Iteration:  48 [0m
+[94m>>> Optimization Iteration:  49 [0m
+[94m>>> Optimization Iteration:  50 [0m
+[94m>>> Optimization Iteration:  51 [0m
+[94m>>> Optimization Iteration:  52 [0m
+[94m>>> Optimization Iteration:  53 [0m
+[94m>>> Optimization Iteration:  54 [0m
+[94m>>> Optimization Iteration:  55 [0m
+[94m>>> Optimization Iteration:  56 [0m
+[94m>>> Optimization Iteration:  57 [0m
+[94m>>> Optimization Iteration:  58 [0m
+[94m>>> Optimization Iteration:  59 [0m
+[94m>>> Optimization Iteration:  60 [0m
+[94m>>> Optimization Iteration:  61 [0m
+[94m>>> Optimization Iteration:  62 [0m
+[94m>>> Optimization Iteration:  63 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q09
+>>> TondIR -> SQL | q09
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q10
+>>> TondIR -> SQL | q10
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Optimization Iteration:  36 [0m
+[94m>>> Optimization Iteration:  37 [0m
+[94m>>> Optimization Iteration:  38 [0m
+[94m>>> Optimization Iteration:  39 [0m
+[94m>>> Optimization Iteration:  40 [0m
+[94m>>> Optimization Iteration:  41 [0m
+[94m>>> Optimization Iteration:  42 [0m
+[94m>>> Optimization Iteration:  43 [0m
+[94m>>> Optimization Iteration:  44 [0m
+[94m>>> Optimization Iteration:  45 [0m
+[94m>>> Optimization Iteration:  46 [0m
+[94m>>> Optimization Iteration:  47 [0m
+[94m>>> Optimization Iteration:  48 [0m
+[94m>>> Optimization Iteration:  49 [0m
+[94m>>> Optimization Iteration:  50 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q11
+>>> TondIR -> SQL | q11
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Optimization Iteration:  36 [0m
+[94m>>> Optimization Iteration:  37 [0m
+[94m>>> Optimization Iteration:  38 [0m
+[94m>>> Optimization Iteration:  39 [0m
+[94m>>> Optimization Iteration:  40 [0m
+[94m>>> Optimization Iteration:  41 [0m
+[94m>>> Optimization Iteration:  42 [0m
+[94m>>> Optimization Iteration:  43 [0m
+[94m>>> Optimization Iteration:  44 [0m
+[94m>>> Optimization Iteration:  45 [0m
+[94m>>> Optimization Iteration:  46 [0m
+[94m>>> Optimization Iteration:  47 [0m
+[94m>>> Optimization Iteration:  48 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q12
+>>> TondIR -> SQL | q12
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Optimization Iteration:  36 [0m
+[94m>>> Optimization Iteration:  37 [0m
+[94m>>> Optimization Iteration:  38 [0m
+[94m>>> Optimization Iteration:  39 [0m
+[94m>>> Optimization Iteration:  40 [0m
+[94m>>> Optimization Iteration:  41 [0m
+[94m>>> Optimization Iteration:  42 [0m
+[94m>>> Optimization Iteration:  43 [0m
+[94m>>> Optimization Iteration:  44 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q13
+>>> TondIR -> SQL | q13
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q14
+>>> TondIR -> SQL | q14
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q15
+>>> TondIR -> SQL | q15
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Optimization Iteration:  36 [0m
+[94m>>> Optimization Iteration:  37 [0m
+[94m>>> Optimization Iteration:  38 [0m
+[94m>>> Optimization Iteration:  39 [0m
+[94m>>> Optimization Iteration:  40 [0m
+[94m>>> Optimization Iteration:  41 [0m
+[94m>>> Optimization Iteration:  42 [0m
+[94m>>> Optimization Iteration:  43 [0m
+[94m>>> Optimization Iteration:  44 [0m
+[94m>>> Optimization Iteration:  45 [0m
+[94m>>> Optimization Iteration:  46 [0m
+[94m>>> Optimization Iteration:  47 [0m
+[94m>>> Optimization Iteration:  48 [0m
+[94m>>> Optimization Iteration:  49 [0m
+[94m>>> Optimization Iteration:  50 [0m
+[94m>>> Optimization Iteration:  51 [0m
+[94m>>> Optimization Iteration:  52 [0m
+[94m>>> Optimization Iteration:  53 [0m
+[94m>>> Optimization Iteration:  54 [0m
+[94m>>> Optimization Iteration:  55 [0m
+[94m>>> Optimization Iteration:  56 [0m
+[94m>>> Optimization Iteration:  57 [0m
+[94m>>> Optimization Iteration:  58 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q16
+>>> TondIR -> SQL | q16
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q17
+>>> TondIR -> SQL | q17
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q18
+>>> TondIR -> SQL | q18
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q19
+>>> TondIR -> SQL | q19
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Optimization Iteration:  36 [0m
+[94m>>> Optimization Iteration:  37 [0m
+[94m>>> Optimization Iteration:  38 [0m
+[94m>>> Optimization Iteration:  39 [0m
+[94m>>> Optimization Iteration:  40 [0m
+[94m>>> Optimization Iteration:  41 [0m
+[94m>>> Optimization Iteration:  42 [0m
+[94m>>> Optimization Iteration:  43 [0m
+[94m>>> Optimization Iteration:  44 [0m
+[94m>>> Optimization Iteration:  45 [0m
+[94m>>> Optimization Iteration:  46 [0m
+[94m>>> Optimization Iteration:  47 [0m
+[94m>>> Optimization Iteration:  48 [0m
+[94m>>> Optimization Iteration:  49 [0m
+[94m>>> Optimization Iteration:  50 [0m
+[94m>>> Optimization Iteration:  51 [0m
+[94m>>> Optimization Iteration:  52 [0m
+[94m>>> Optimization Iteration:  53 [0m
+[94m>>> Optimization Iteration:  54 [0m
+[94m>>> Optimization Iteration:  55 [0m
+[94m>>> Optimization Iteration:  56 [0m
+[94m>>> Optimization Iteration:  57 [0m
+[94m>>> Optimization Iteration:  58 [0m
+[94m>>> Optimization Iteration:  59 [0m
+[94m>>> Optimization Iteration:  60 [0m
+[94m>>> Optimization Iteration:  61 [0m
+[94m>>> Optimization Iteration:  62 [0m
+[94m>>> Optimization Iteration:  63 [0m
+[94m>>> Optimization Iteration:  64 [0m
+[94m>>> Optimization Iteration:  65 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q20
+>>> TondIR -> SQL | q20
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Optimization Iteration:  36 [0m
+[94m>>> Optimization Iteration:  37 [0m
+[94m>>> Optimization Iteration:  38 [0m
+[94m>>> Optimization Iteration:  39 [0m
+[94m>>> Optimization Iteration:  40 [0m
+[94m>>> Optimization Iteration:  41 [0m
+[94m>>> Optimization Iteration:  42 [0m
+[94m>>> Optimization Iteration:  43 [0m
+[94m>>> Optimization Iteration:  44 [0m
+[94m>>> Optimization Iteration:  45 [0m
+[94m>>> Optimization Iteration:  46 [0m
+[94m>>> Optimization Iteration:  47 [0m
+[94m>>> Optimization Iteration:  48 [0m
+[94m>>> Optimization Iteration:  49 [0m
+[94m>>> Optimization Iteration:  50 [0m
+[94m>>> Optimization Iteration:  51 [0m
+[94m>>> Optimization Iteration:  52 [0m
+[94m>>> Optimization Iteration:  53 [0m
+[94m>>> Optimization Iteration:  54 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q21
+>>> TondIR -> SQL | q21
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Optimization Iteration:  36 [0m
+[94m>>> Optimization Iteration:  37 [0m
+[94m>>> Optimization Iteration:  38 [0m
+[94m>>> Optimization Iteration:  39 [0m
+[94m>>> Optimization Iteration:  40 [0m
+[94m>>> Optimization Iteration:  41 [0m
+[94m>>> Optimization Iteration:  42 [0m
+[94m>>> Optimization Iteration:  43 [0m
+[94m>>> Optimization Iteration:  44 [0m
+[94m>>> Optimization Iteration:  45 [0m
+[94m>>> Optimization Iteration:  46 [0m
+[94m>>> Optimization Iteration:  47 [0m
+[94m>>> Optimization Iteration:  48 [0m
+[94m>>> Optimization Iteration:  49 [0m
+[94m>>> Optimization Iteration:  50 [0m
+[94m>>> Optimization Iteration:  51 [0m
+[94m>>> Optimization Iteration:  52 [0m
+[94m>>> Fully Optimized. [0m
+>>> ANF -> TondIR | q22
+>>> TondIR -> SQL | q22
+[94m>>> Starting Optimization[0m
+[94m>>> Optimization Iteration:  1 [0m
+[94m>>> Optimization Iteration:  2 [0m
+[94m>>> Optimization Iteration:  3 [0m
+[94m>>> Optimization Iteration:  4 [0m
+[94m>>> Optimization Iteration:  5 [0m
+[94m>>> Optimization Iteration:  6 [0m
+[94m>>> Optimization Iteration:  7 [0m
+[94m>>> Optimization Iteration:  8 [0m
+[94m>>> Optimization Iteration:  9 [0m
+[94m>>> Optimization Iteration:  10 [0m
+[94m>>> Optimization Iteration:  11 [0m
+[94m>>> Optimization Iteration:  12 [0m
+[94m>>> Optimization Iteration:  13 [0m
+[94m>>> Optimization Iteration:  14 [0m
+[94m>>> Optimization Iteration:  15 [0m
+[94m>>> Optimization Iteration:  16 [0m
+[94m>>> Optimization Iteration:  17 [0m
+[94m>>> Optimization Iteration:  18 [0m
+[94m>>> Optimization Iteration:  19 [0m
+[94m>>> Optimization Iteration:  20 [0m
+[94m>>> Optimization Iteration:  21 [0m
+[94m>>> Optimization Iteration:  22 [0m
+[94m>>> Optimization Iteration:  23 [0m
+[94m>>> Optimization Iteration:  24 [0m
+[94m>>> Optimization Iteration:  25 [0m
+[94m>>> Optimization Iteration:  26 [0m
+[94m>>> Optimization Iteration:  27 [0m
+[94m>>> Optimization Iteration:  28 [0m
+[94m>>> Optimization Iteration:  29 [0m
+[94m>>> Optimization Iteration:  30 [0m
+[94m>>> Optimization Iteration:  31 [0m
+[94m>>> Optimization Iteration:  32 [0m
+[94m>>> Optimization Iteration:  33 [0m
+[94m>>> Optimization Iteration:  34 [0m
+[94m>>> Optimization Iteration:  35 [0m
+[94m>>> Optimization Iteration:  36 [0m
+[94m>>> Fully Optimized. [0m
+{
+ "translated": 44,
+ "expected": 44,
+ "sha256": {
+  "q01.sql": "0da4c1fbf3c50760f3979b991e55da72ba2f4e74b6ada4991b5b5df7e3cf1c18",
+  "q01_opt.sql": "6bd8e766ab2a44e896ad47fc102644c71c497725cee15ba8212180fe535fcebb",
+  "q02.sql": "8bb5026005f985f4099b91a66272afe9ea31a0af2e1ded623bfd8454331a9ca7",
+  "q02_opt.sql": "47b73bb9a03de71b0b980cea173f44f90bba235d79d0bff15281dee76b54226a",
+  "q03.sql": "6fa5dd2ea3fb18709919fccf85a59a1af65cf13e5fb312e0572b232e1fc03685",
+  "q03_opt.sql": "d467c15f05074d51aeea72dce3edaf46e782a1bc89c25079a1517dbddd677e12",
+  "q04.sql": "4d4c0a5a3680744db1ff5dae6f26430cebecc235db68d2c6ba9437f3384824d4",
+  "q04_opt.sql": "83ce2b36eaf0bcba90c684a981fec14a4bb649bd1b24ac0be6dc933c8b7457b6",
+  "q05.sql": "dbc42e95b4d5cf700edddc5959c1743a4fc7d11bed98b668b7d9ff4df6401d06",
+  "q05_opt.sql": "47bdcc3ef390b3d6d4a11da169f5967b2cda1b53998f933ac8f16018f5c3cdaa",
+  "q06.sql": "3753fad0953f4210b910b0dde4ff4424c066030e0d765aed8a19155358ce4b0a",
+  "q06_opt.sql": "f362b371ddac5238be110939e21fb9c6649519f297c5acbb49ba0401832ffb58",
+  "q07.sql": "39a2f2204aa240a88a9dd3cc74d0b8d9ad63172cebcdbfef30e6223edf82d70f",
+  "q07_opt.sql": "72ed64af066a9d32a013268e7fafb655c40b3e623703c87bc64bcc2055135f6b",
+  "q08.sql": "a5df886b7ed90afb9388e0d5e6b34ff1d04a389d9eb6b1e9b91feb77eba8d82b",
+  "q08_opt.sql": "65d9daa6f37d01b104390c7b2c178d584a8d0d814c06e3dff999719b4a455c45",
+  "q09.sql": "c5e6ac2c8808e55b8985f92ba84498b7ea3304d214ef0625be57b006449087a7",
+  "q09_opt.sql": "87e8c58a70988107a14df6cfdba67e109008669ffd2b2bad368494705b1d789d",
+  "q10.sql": "4ba6124fc25aed0be57c19275e82d1af05671d27931a4c407ad298bc8b025e4b",
+  "q10_opt.sql": "43e15b8a97de9d02f3bebbcdcb9726db8f15b290faf9404fe731df413f60f92e",
+  "q11.sql": "5099d744633a6426639c36a2aac1eb58d90ba6d00a9966fb5adfa5eb989a4861",
+  "q11_opt.sql": "0700689ef6a6faaff2d2d681e9a1d54c90b26d376945b640a8e8c86adef3b09d",
+  "q12.sql": "4d1e5a658cf5fd64bce9637c68a04b5d5658f5a343f1234544247ac6d07d5a73",
+  "q12_opt.sql": "0231a729872fa3bd26f07e6e1e6d999fc55a5f3732a17cc53113dcb5a3f8693d",
+  "q13.sql": "3f23c7e67f157b9160d0f4196fd4c5c021b8a3b430d70864ff6176cac07643ed",
+  "q13_opt.sql": "f6230eb162d158c987f4f821f39ef1191f12f55060bc1ce95ac2d6d813f1393a",
+  "q14.sql": "31e55fe09b75237569c05cd3966c16b3073e492496486eddafb5e2696f33bcab",
+  "q14_opt.sql": "5ad6e12314e46fd22f59e9f69d4e4eee8ccdd3b4c561cfcac9747e5f240afe8f",
+  "q15.sql": "afd555022604fce0886a7f6986f7e18d4a8dcb2aae72a26b963e693938164c2a",
+  "q15_opt.sql": "a4014e9a9b06955a3d3004d2f5f9fd11b5d5e11cd9c42096daeb3d295e650d9c",
+  "q16.sql": "731034c15cc2d9c457446e7b790538495e5a55337017abe8312bcb3cfe424a3d",
+  "q16_opt.sql": "de85ba545464c3035a182e10d9308ee032b920f38964c32f24658538cd6cf851",
+  "q17.sql": "9cc9af360c9f8159eb1f0acce1f8eb62728ed671d6b6c1dd6395883840648eec",
+  "q17_opt.sql": "4eb5e99d50f3e45346b4f0a73fc0c306202353b2e9d097a00863349747825af9",
+  "q18.sql": "13349db8df903838c5529387b5567cc0260a83a51e3abc0a954bf6d16a3d6b2a",
+  "q18_opt.sql": "28700df415f451274596236c6adfa2a7397d87a899e999e0f31b9992f29dde40",
+  "q19.sql": "72fe694a60700870d61634657e87ae8606e7c293d4e915c935c90e3fbf03b38e",
+  "q19_opt.sql": "cddcd6190eb416fdde46c535dded0e25a3b85851f89d5812245a6f161d6ae396",
+  "q20.sql": "aa18c77294041cc7e5777728c03ba64e29ee21ab45f5530b5cef017af9217dbf",
+  "q20_opt.sql": "d961dd83706d3e985f60ae415592812f4f1b84b9ba2d43caac3101a8f546161b",
+  "q21.sql": "91e150d704819ad4c4b7164fd9ea2a64ba117f30ba006b19d50453303686f351",
+  "q21_opt.sql": "e82d591bee4c5dfa4a095045438d8899c1519d4b6e8ea9ccdfc8ec9a1a63ea18",
+  "q22.sql": "4caec461f8d49a2874b31524ee0b62fe718e3c5fecdb96e327a0d74fbf6c8f00",
+  "q22_opt.sql": "0343d454ec9d264c79facf9d1b0a483371360491d3aa936bb7a50b566b250289"
+ }
+}

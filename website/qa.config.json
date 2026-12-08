@@ -1,0 +1,83 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": [
+  "pytond-plan-shrink-prefs"
+ ],
+ "steps": [
+  {
+   "name": "choose query 6",
+   "actions": [
+    {
+     "click": "[data-q=q06]"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#sheets",
+      "q06"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "compare with query 21",
+   "actions": [
+    {
+     "select": [
+      "#compare",
+      "q21"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#sheets",
+      "3592"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "open methods",
+   "actions": [
+    {
+     "click": "details:first-of-type summary"
+    }
+   ],
+   "expect": [
+    {
+     "visible": "details[open] p"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "reducedExpect": [
+   {
+    "hidden": "#play"
+   }
+  ],
+  "play": "#play",
+  "pausedExpect": [
+   {
+    "text": [
+     "#playstate",
+     "paused"
+    ]
+   }
+  ]
+ },
+ "colorSchemes": [
+  "dark"
+ ],
+ "export": {
+  "trigger": "#export",
+  "checker": "python3 website/tools/check_export.py {file}"
+ },
+ "minTabStops": 5
+}

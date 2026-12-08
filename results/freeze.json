@@ -1,0 +1,19 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-06T00:45:41+0530",
+ "files": {
+  "PROTOCOL.md": "4d23cc5db186a0939b00764e012406428996fb20cb3a6cea00b3a6db977090f7",
+  "environment/ddb010/pyproject.toml": "1d37aeed9fbe8ef1f79050ce97116c16e6c3811440d678af7d485e9b87471260",
+  "environment/ddb1/pyproject.toml": "7b28593e4715cc281e8adefca589b0eb688cfbb34632feca9601753c751b1382",
+  "environment/ddb1/uv.lock": "285bc55fe370aa0ecfcad3b8e96f1672a2305c986fa4b4f7d0a4841a87231c73",
+  "environment/generated-sql.sha256": "9c3ea4ae9c073e5620832dfd5c341b8adfe29057b0170859b8004460618bbf41",
+  "scripts/gen_data.py": "ecc352c74cc9164318d3ac61be1297207ef39abcc0511c32b4da522b23b6e547",
+  "scripts/run_all.py": "b3bdaa15ff83160f4f0ef6dcdc2958d7982e040dcdfa24fcf124eb5835c817e9",
+  "scripts/run_eval.py": "9e7c9ce8a488ff0d5675ba72786ff9de77823f5e1c03a8f5ce3b5b39e630c59a",
+  "scripts/translate.py": "ef773cc24e5ecf735c542e919acb281228582b9e3bba5e64f4ff47d12231ced8",
+  "src/analysis.py": "cc35a49a903364337a1cd50c8ed80a76173176ed7742030102413858d0d5907c",
+  "src/prt_shim.py": "c9a2d66356bc40bed882320d6fc6ec4c566a8f93ac38dd8f5f7d40e223c194bd",
+  "src/pytond_repro.py": "c8dd09f2166150c50b3b9715a6eed3bd837ec70be3531f15b74a638858699788",
+  "tests/test_repro.py": "02a91cb34f467dbde95bf39f373b87b2a3efb005c32365d3fd4ace23c9195215"
+ }
+}

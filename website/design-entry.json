@@ -1,0 +1,9 @@
+{
+ "slug": "pytond-duckdb-plan-shrink",
+ "institution": "Edinburgh",
+ "area": "databases: compiling Python data science programs to SQL",
+ "accent": "#00708a",
+ "type_pairing": "Avenir Next headings and labels / Palatino text / Menlo figures and query ids (system stacks)",
+ "archetype": "translation proof split: question, the paper's claim and our result beside one saved TPC-H query's two plans as operator tallies, then the paper half beside our half under setting-named headings, one operator-count chart, then a query bench with query list, evidence sheet, compare picker and export, then closed disclosures",
+ "signature": "plan shrink rail: each of 22 TPC-H queries as one rail on a log operator-count axis, the unoptimized plan an open ink ring, the optimized plan a solid petrol dot, joined by a hairline whose length is the shrink"
+}

@@ -1,0 +1,247 @@
+{
+ "validator": "validate/validate_results.py",
+ "inputs": {
+  "results/baseline-dev-sf0.1-duckdb1.4.1-run2/progress.jsonl": "aa726d7d0b1dbf6c970add73a4682536a7784ae2d35a00c5b40b6c2401a63fea",
+  "results/failed-attempt-3-extension/eval-0.10.1/progress.jsonl": "324544dd29433a957abeca0697942bc7290b0ac6593ccfd49a568b100191b02e",
+  "results/extension-run.json": "a786418a28d8ce979b0e3ace9a937daa28c4331e66001ace84d2fc5cee66fd24",
+  "PROTOCOL.md": "4d23cc5db186a0939b00764e012406428996fb20cb3a6cea00b3a6db977090f7"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "dev slice counts and geometric means recomputed",
+   "ok": true,
+   "detail": "{\"opt_agree\": 22, \"unopt_agree\": 21, \"opt_faster\": 22, \"gm_speedup\": 13.912, \"gm_opt_over_pandas\": 4.502, \"sd_log_speedup\": 0.9871}"
+  },
+  {
+   "name": "0.10.1 partial run counts and speedups recomputed",
+   "ok": true,
+   "detail": "{\"n_rows\": 6, \"opt_agree\": 6, \"unopt_agree\": 6, \"gm_speedup\": 87.275, \"min_speedup\": 19.7, \"max_speedup\": 1975.8}"
+  },
+  {
+   "name": "44 generated SQL files match environment/generated-sql.sha256",
+   "ok": true,
+   "detail": "44 of 44 match; bad []"
+  },
+  {
+   "name": "SF 1 parquet inputs match results/inputs-sf1.sha256",
+   "ok": true,
+   "detail": "8 of 8 match; bad []"
+  },
+  {
+   "name": "SF 0.1 parquet inputs match environment/inputs-sf0.1.sha256",
+   "ok": true,
+   "detail": "8 of 8 match; bad []"
+  },
+  {
+   "name": "sealed files unchanged (results/freeze.json)",
+   "ok": true,
+   "detail": "13 of 13 match; changed []"
+  },
+  {
+   "name": "primary endpoint correctly reported as not computed",
+   "ok": true,
+   "detail": "no duckdb 1.4.1 SF 1 rows; 0.10.1 has 6 of 22; cohort 0 is under the floor of 20"
+  },
+  {
+   "name": "split identity: 0.10.1 queries are a subset of the dev query set; dev is SF 0.1 only, extension SF 1 only",
+   "ok": true,
+   "detail": "dev sf 0.1, ext sf 1"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap q01 and q02 rows in dev slice",
+   "rejected": true
+  },
+  {
+   "name": "score change: q05 optimized timings x3 in dev slice",
+   "rejected": true
+  },
+  {
+   "name": "membership: drop q11 from dev slice",
+   "rejected": true
+  },
+  {
+   "name": "label flip: q21 unoptimized marked as agreeing",
+   "rejected": true
+  },
+  {
+   "name": "label flip: 0.10.1 q03 optimized marked as disagreeing",
+   "rejected": true
+  },
+  {
+   "name": "score change: 0.10.1 q02 unoptimized timings halved",
+   "rejected": true
+  },
+  {
+   "name": "membership: planted q08 row in 0.10.1 run",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": null,
+  "primary": {
+   "computable": false,
+   "paired_cohort": 0,
+   "floor": 20,
+   "R": null,
+   "reason": "no duckdb 1.4.1 SF 1 rows; 0.10.1 has 6 of 22; cohort 0 is under the floor of 20"
+  },
+  "dev_slice": {
+   "engine": "1.4.1",
+   "sf": 0.1,
+   "threads": 1,
+   "n_rows": 22,
+   "opt_agree": 22,
+   "unopt_agree": 21,
+   "both_agree": 21,
+   "opt_faster": 22,
+   "gm_speedup": 13.912,
+   "min_speedup": 2.3,
+   "max_speedup": 85.1,
+   "sd_log_speedup": 0.9871,
+   "speedup_by_query": {
+    "q01": 11.176,
+    "q02": 18.19,
+    "q03": 32.975,
+    "q04": 31.68,
+    "q05": 13.755,
+    "q06": 62.196,
+    "q07": 27.098,
+    "q08": 14.643,
+    "q09": 21.887,
+    "q10": 14.477,
+    "q11": 6.897,
+    "q12": 16.116,
+    "q13": 2.731,
+    "q14": 23.523,
+    "q15": 49.958,
+    "q16": 2.265,
+    "q17": 7.704,
+    "q18": 4.486,
+    "q19": 4.763,
+    "q20": 14.045,
+    "q21": 85.104,
+    "q22": 3.934
+   },
+   "disagree": {
+    "q21": "shape (47, 2) vs (37, 2)"
+   },
+   "gm_opt_over_pandas": 4.502,
+   "ops": {
+    "q01": [
+     57,
+     10
+    ],
+    "q02": [
+     457,
+     24
+    ],
+    "q03": [
+     107,
+     13
+    ],
+    "q04": [
+     64,
+     22
+    ],
+    "q05": [
+     108,
+     19
+    ],
+    "q06": [
+     73,
+     4
+    ],
+    "q07": [
+     146,
+     22
+    ],
+    "q08": [
+     170,
+     24
+    ],
+    "q09": [
+     100,
+     19
+    ],
+    "q10": [
+     121,
+     14
+    ],
+    "q11": [
+     130,
+     22
+    ],
+    "q12": [
+     99,
+     24
+    ],
+    "q13": [
+     40,
+     14
+    ],
+    "q14": [
+     68,
+     19
+    ],
+    "q15": [
+     136,
+     21
+    ],
+    "q16": [
+     80,
+     33
+    ],
+    "q17": [
+     82,
+     13
+    ],
+    "q18": [
+     73,
+     25
+    ],
+    "q19": [
+     146,
+     53
+    ],
+    "q20": [
+     149,
+     35
+    ],
+    "q21": [
+     3592,
+     73
+    ],
+    "q22": [
+     107,
+     38
+    ]
+   }
+  },
+  "extension_0.10.1_partial": {
+   "engine": "0.10.1",
+   "sf": 1,
+   "threads": 1,
+   "n_rows": 6,
+   "opt_agree": 6,
+   "unopt_agree": 6,
+   "both_agree": 6,
+   "opt_faster": 6,
+   "gm_speedup": 87.275,
+   "min_speedup": 19.7,
+   "max_speedup": 1975.8,
+   "sd_log_speedup": 1.6684,
+   "speedup_by_query": {
+    "q01": 68.476,
+    "q02": 1975.83,
+    "q03": 124.98,
+    "q04": 25.538,
+    "q05": 19.679,
+    "q06": 52.003
+   },
+   "disagree": {}
+  }
+ }
+}

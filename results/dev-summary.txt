@@ -1,0 +1,13 @@
+meta {'duckdb': '1.4.1', 'python': '3.11.15', 'machine': 'arm64', 'sf': 0.1, 'threads': 1}
+q21 unopt why: ['shape (47, 2) vs (37, 2)']
+n queries 22
+GM opt over unopt (22): 13.912
+GM opt over pandas (22): 4.502
+queries opt faster than unopt: 22 / 22
+SD of split-half log-speedup difference: 0.055
+SD across queries of log speedup: 0.9871
+noise-only: 95% CI half-width at n=22 on log scale 0.0230 (ratio x1.023); margin log(1/0.9)=0.1054
+  n needed for half-width <= margin: 2
+pessimistic (between-query SD): 95% CI half-width at n=22 on log scale 0.4125 (ratio x1.511); margin log(1/0.9)=0.1054
+  n needed for half-width <= margin: 338
+ops unopt/opt: [('q01', 57, 10), ('q02', 457, 24), ('q03', 107, 13), ('q04', 64, 22), ('q05', 108, 19), ('q06', 73, 4), ('q07', 146, 22), ('q08', 170, 24), ('q09', 100, 19), ('q10', 121, 14), ('q11', 130, 22), ('q12', 99, 24), ('q13', 40, 14), ('q14', 68, 19), ('q15', 136, 21), ('q16', 80, 33), ('q17', 82, 13), ('q18', 73, 25), ('q19', 146, 53), ('q20', 149, 35), ('q21', 3592, 73), ('q22', 107, 38)]

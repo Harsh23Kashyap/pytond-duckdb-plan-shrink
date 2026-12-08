@@ -1,0 +1,9 @@
+{
+ "disposition": "non-match reported",
+ "affected_claims": [
+  "dev-q21-unopt-row-count"
+ ],
+ "reason": "Unoptimized PyTond SQL for q21 returned 37 rows in the first run and 46 rows in the clean rerun (pandas reference 47 both times). Cohort (21 of 22), counts (opt agree 22/22, unopt agree 21/22, opt faster 22/22) and verdict match exactly; GM speedup 13.230x vs 13.912x, ratio 0.951, inside the x1.1 tolerance. The exact-match rule on the disagreement detail fails, so the q21 row count is not reproducible and the first rerun record stands unedited.",
+ "not_retried": true,
+ "note_for_findings": "State beside the q21 result: the clean rerun did not match (37 rows first, 46 rows in the rerun, pandas 47); report q21 unopt only as disagreeing, never with a fixed row count."
+}

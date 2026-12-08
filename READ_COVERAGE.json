@@ -1,0 +1,76 @@
+{
+ "paper": {
+  "title": "PyTond: Efficient Python Data Science on the Shoulders of Databases",
+  "version": "arXiv v1",
+  "url": "https://arxiv.org/abs/2407.11616v1",
+  "pdf_sha256": "0a05fb4af7a293319a27fc33346dce262ef0fe77a6988369d04813abe6b18c87"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "I Introduction",
+  "V Evaluation (V-A setup, V-B end-to-end, V-C micro-benchmarks)",
+  "VII Conclusion and Future Work"
+ ],
+ "pages_total": 14,
+ "pages_read": 7,
+ "pages_skimmed": 7,
+ "pages_read_list": [
+  1,
+  2,
+  8,
+  9,
+  10,
+  11,
+  13
+ ],
+ "pages_skimmed_list": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  12,
+  14
+ ],
+ "figures_total": 10,
+ "figures_inspected": [
+  "Fig. tpch_end2end_1 (TPC-H, 1 thread) as image",
+  "Fig. optimization (O1 to O4 breakdown) as image",
+  "Other evaluation figures: captions only"
+ ],
+ "code": {
+  "repo": "https://github.com/edin-dal/pytond",
+  "commit": "cf292729d4efe4baf076a9ef8ab3ac5009e1f0e6",
+  "license": "none found",
+  "files_read": [
+   {
+    "path": "README.md",
+    "lines": 112
+   },
+   {
+    "path": "benchmark/bench_1.py",
+    "lines": 80
+   },
+   {
+    "path": "benchmark/workloads/tpch.py",
+    "lines": 40
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "N3 and N9 workloads",
+   "reason": "Kaggle login required"
+  },
+  {
+   "path": "benchmark/executer/runners/hyper.py",
+   "reason": "Hyper backend not on the reproduced path"
+  }
+ ],
+ "open_questions": [
+  "Section IV Efficiency (p7) was skimmed; read the optimization rules in full before designing the reproduction.",
+  "README says the repo differs from the paper; check whether the pregenerated SQL matches the paper's version.",
+  "Paper uses DuckDB 0.9.1, README pins duckdb 0.10.1; pick one and record it."
+ ]
+}

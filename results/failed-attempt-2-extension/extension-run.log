@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "./scripts/run_all.py", line 8, in <module>
+    import pytond_repro as R
+  File "./scripts/../src/pytond_repro.py", line 13, in <module>
+    import duckdb
+ModuleNotFoundError: No module named 'duckdb'

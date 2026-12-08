@@ -1,0 +1,57 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment/ddb1 venv (duckdb 1.4.1, python 3.11.15), no new build; python -B, PYTHONDONTWRITEBYTECODE=1, PYTHONPYCACHEPREFIX pointed at an empty path, UV_NO_CACHE=1, PIP_NO_CACHE_DIR=1",
+ "scope": "development slice, SF 0.1, 22 TPC-H queries, opt and unopt PyTond SQL plus the pandas control. The sealed SF 1 two-engine extension is not rerun because its first run never completed (AMENDMENT-3.md).",
+ "first_run": "results/baseline-dev-sf0.1-duckdb1.4.1-run2/progress.jsonl",
+ "rerun": "results/rerun-dev-sf0.1-duckdb1.4.1/progress.jsonl",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=/tmp/study255-no-pycache-unused UV_NO_CACHE=1 PIP_NO_CACHE_DIR=1 environment/ddb1/.venv/bin/python -B scripts/run_baseline.py 0.1 results/rerun-dev-sf0.1-duckdb1.4.1",
+  "python3 -B validate/compare_rerun.py"
+ ],
+ "compared": [
+  "engine",
+  "sf",
+  "threads",
+  "n_rows",
+  "opt_agree",
+  "unopt_agree",
+  "both_agree",
+  "opt_faster",
+  "disagree",
+  "ops",
+  "cohort",
+  "verdict",
+  "gm_speedup (tolerance)"
+ ],
+ "excluded_fields": [
+  "pandas_ms",
+  "unopt_ms",
+  "opt_ms",
+  "per-query speedups (timing derived)"
+ ],
+ "tolerances": {
+  "gm_speedup": "rerun / first within [1/1.1, 1.1]"
+ },
+ "first": {
+  "opt_agree": 22,
+  "unopt_agree": 21,
+  "both_agree": 21,
+  "opt_faster": 22,
+  "gm_speedup": 13.912,
+  "gm_opt_over_pandas": 4.502
+ },
+ "rerun_values": {
+  "opt_agree": 22,
+  "unopt_agree": 21,
+  "both_agree": 21,
+  "opt_faster": 22,
+  "gm_speedup": 13.23,
+  "gm_opt_over_pandas": 4.459
+ },
+ "gm_ratio": 0.951,
+ "cohort_size": 21,
+ "matched": false,
+ "differences": [
+  "disagree: first {'q21': 'shape (47, 2) vs (37, 2)'} rerun {'q21': 'shape (47, 2) vs (46, 2)'}"
+ ]
+}

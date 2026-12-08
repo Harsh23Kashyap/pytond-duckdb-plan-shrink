@@ -1,0 +1,369 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The sealed primary endpoint was not computed: the scale factor 1 run produced 0 paired queries against a floor of 20, so the result is inconclusive.",
+   "display_values": [
+    "1",
+    "0",
+    "20"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The DuckDB 0.10.1 run was killed (return code 137) after 2317.6 s during query 7, having written 6 of 22 query records; DuckDB 1.4.1 never ran at scale factor 1.",
+   "display_values": [
+    "0.10.1",
+    "137",
+    "2317.6",
+    "7",
+    "6",
+    "22",
+    "1.4.1",
+    "1"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "On the 6 of 22 queries DuckDB 0.10.1 reached, both SQL variants agreed with pandas on 6 of 6, and optimized SQL was faster by 19.7x to 1975.8x, geometric mean 87.3x (exploratory only).",
+   "display_values": [
+    "6",
+    "22",
+    "0.10.1",
+    "19.7x",
+    "1975.8x",
+    "87.3x"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "On the development slice (scale factor 0.1, DuckDB 1.4.1), the translator produced 44 of 44 SQL files for 22 queries.",
+   "display_values": [
+    "0.1",
+    "1.4.1",
+    "44",
+    "22"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Optimized SQL agreed with pandas on 22 of 22 queries and unoptimized SQL on 21 of 22; query 21's unoptimized SQL returned 37 rows in the first run and 46 in the clean rerun against pandas' 47, so the clean rerun did not match on this row count.",
+   "display_values": [
+    "22",
+    "21",
+    "37",
+    "46",
+    "47"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Optimized SQL was faster than unoptimized SQL on 22 of 22 queries, geometric mean 13.9x (13.912x first run, 13.230x clean rerun, ratio 0.951, inside the x1.1 tolerance).",
+   "display_values": [
+    "22",
+    "13.9x",
+    "13.912x",
+    "13.230x",
+    "0.951",
+    "x1.1"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The paper reports 1.55x for the same comparison on DuckDB 0.9.1; engine version, scale factor and CPU all differ, so this is a difference in setup, not a test of the paper's number.",
+   "display_values": [
+    "1.55x",
+    "0.9.1"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Optimized SQL over pandas had a geometric mean of 4.5x over 22 queries (4.502x first run, 4.459x rerun); the paper reports 3.6x.",
+   "display_values": [
+    "4.5x",
+    "22",
+    "4.502x",
+    "4.459x",
+    "3.6x"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "The ratio of physical operators, unoptimized plan over optimized plan, ranged from 2.4 (query 16, 80 against 33) to 49.2 (query 21, 3592 against 73) over 22 queries.",
+   "display_values": [
+    "2.4",
+    "16",
+    "80",
+    "33",
+    "49.2",
+    "21",
+    "3592",
+    "73",
+    "22"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "DuckDB 0.10.1 rejects EXPLAIN (FORMAT JSON) on all 12 SQL files it reached, so the mechanism check cannot be computed on 0.10.1 as written.",
+   "display_values": [
+    "0.10.1",
+    "12"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "On 0.10.1 the unoptimized SQL took a median of 77.6 s, 73.0 s and 48.6 s per execution on queries 1 to 3, so the sealed 3600 s per-engine timeout would end the run before query 22.",
+   "display_values": [
+    "0.10.1",
+    "77.6",
+    "73.0",
+    "48.6",
+    "1",
+    "3",
+    "3600",
+    "22"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "A separate validator recomputed every count and geometric mean from the raw records, passed 8 of 8 checks and rejected 7 of 7 planted corruptions.",
+   "display_values": [
+    "8",
+    "7"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "The two-engine run at scale factor 1 with a 21600 s per-engine timeout is unrun.",
+   "display_values": [
+    "1",
+    "21600"
+   ]
+  }
+ ],
+ "queries": [
+  {
+   "query": "q01",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 18.33,
+   "unopt_ms": 204.83,
+   "pandas_ms": 80.68,
+   "opt_ops": 10,
+   "unopt_ops": 57
+  },
+  {
+   "query": "q02",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 2.59,
+   "unopt_ms": 47.07,
+   "pandas_ms": 17.17,
+   "opt_ops": 24,
+   "unopt_ops": 457
+  },
+  {
+   "query": "q03",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 2.68,
+   "unopt_ms": 88.41,
+   "pandas_ms": 26.11,
+   "opt_ops": 13,
+   "unopt_ops": 107
+  },
+  {
+   "query": "q04",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 2.68,
+   "unopt_ms": 84.88,
+   "pandas_ms": 20.93,
+   "opt_ops": 22,
+   "unopt_ops": 64
+  },
+  {
+   "query": "q05",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 2.33,
+   "unopt_ms": 32.11,
+   "pandas_ms": 15.03,
+   "opt_ops": 19,
+   "unopt_ops": 108
+  },
+  {
+   "query": "q06",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 1.59,
+   "unopt_ms": 98.79,
+   "pandas_ms": 3.6,
+   "opt_ops": 4,
+   "unopt_ops": 73
+  },
+  {
+   "query": "q07",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 4.6,
+   "unopt_ms": 124.6,
+   "pandas_ms": 42.22,
+   "opt_ops": 22,
+   "unopt_ops": 146
+  },
+  {
+   "query": "q08",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 2.99,
+   "unopt_ms": 43.83,
+   "pandas_ms": 15.54,
+   "opt_ops": 24,
+   "unopt_ops": 170
+  },
+  {
+   "query": "q09",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 7.75,
+   "unopt_ms": 169.7,
+   "pandas_ms": 57.08,
+   "opt_ops": 19,
+   "unopt_ops": 100
+  },
+  {
+   "query": "q10",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 6.34,
+   "unopt_ms": 91.74,
+   "pandas_ms": 39.33,
+   "opt_ops": 14,
+   "unopt_ops": 121
+  },
+  {
+   "query": "q11",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 1.36,
+   "unopt_ms": 9.38,
+   "pandas_ms": 4.74,
+   "opt_ops": 22,
+   "unopt_ops": 130
+  },
+  {
+   "query": "q12",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 8.46,
+   "unopt_ms": 136.34,
+   "pandas_ms": 28.95,
+   "opt_ops": 24,
+   "unopt_ops": 99
+  },
+  {
+   "query": "q13",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 11.38,
+   "unopt_ms": 31.08,
+   "pandas_ms": 60.44,
+   "opt_ops": 14,
+   "unopt_ops": 40
+  },
+  {
+   "query": "q14",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 2.51,
+   "unopt_ms": 58.97,
+   "pandas_ms": 17.57,
+   "opt_ops": 19,
+   "unopt_ops": 68
+  },
+  {
+   "query": "q15",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 1.87,
+   "unopt_ms": 93.31,
+   "pandas_ms": 11.48,
+   "opt_ops": 21,
+   "unopt_ops": 136
+  },
+  {
+   "query": "q16",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 4.89,
+   "unopt_ms": 11.07,
+   "pandas_ms": 34.57,
+   "opt_ops": 33,
+   "unopt_ops": 80
+  },
+  {
+   "query": "q17",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 6.37,
+   "unopt_ms": 49.05,
+   "pandas_ms": 11.22,
+   "opt_ops": 13,
+   "unopt_ops": 82
+  },
+  {
+   "query": "q18",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 22.07,
+   "unopt_ms": 99.01,
+   "pandas_ms": 34.87,
+   "opt_ops": 25,
+   "unopt_ops": 73
+  },
+  {
+   "query": "q19",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 17.5,
+   "unopt_ms": 83.37,
+   "pandas_ms": 34.23,
+   "opt_ops": 53,
+   "unopt_ops": 146
+  },
+  {
+   "query": "q20",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 5.07,
+   "unopt_ms": 71.16,
+   "pandas_ms": 15.81,
+   "opt_ops": 35,
+   "unopt_ops": 149
+  },
+  {
+   "query": "q21",
+   "opt_agree": true,
+   "unopt_agree": false,
+   "opt_ms": 33.65,
+   "unopt_ms": 2863.47,
+   "pandas_ms": 75.71,
+   "opt_ops": 73,
+   "unopt_ops": 3592
+  },
+  {
+   "query": "q22",
+   "opt_agree": true,
+   "unopt_agree": true,
+   "opt_ms": 3.52,
+   "unopt_ms": 13.84,
+   "pandas_ms": 15.98,
+   "opt_ops": 38,
+   "unopt_ops": 107
+  }
+ ],
+ "data_sha256": "3947a949bff57f5ad01a72b40f1902e992636cf6636b37e379ecdd9affe264ef"
+}

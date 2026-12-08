@@ -1,0 +1,28 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/ddb1/.venv/bin/python ./scripts/run_all.py",
+ "started": "2026-12-06T00:54:05+0530",
+ "finished": "2026-12-06T01:32:46+0530",
+ "exit_code": 1,
+ "outputs": [
+  "results/failed-attempt-3-extension/eval-0.10.1/progress.jsonl",
+  "results/failed-attempt-3-extension/receipts/eval-0.10.1.json.gz",
+  "results/failed-attempt-3-extension/extension-run.log"
+ ],
+ "receipts": 1,
+ "status": "failed: duckdb 0.10.1 subprocess killed (return code 137) during q07 after 6 of 22 queries; duckdb 1.4.1 not run; primary endpoint not computed",
+ "amendments": [
+  "AMENDMENT-1.md",
+  "AMENDMENT-2.md",
+  "AMENDMENT-3.md"
+ ],
+ "earlier_failed_attempts": [
+  "results/failed-attempt-1-eval/NOTE.txt",
+  "results/failed-attempt-2-extension/extension-run.log"
+ ],
+ "primary": {
+  "computed": false,
+  "reason": "no duckdb 1.4.1 SF 1 run; 0.10.1 run has 6 of 22 queries; cohort floor is 20"
+ },
+ "failure_kept": "results/failed-attempt-3-extension/"
+}
